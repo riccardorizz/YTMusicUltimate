@@ -1,0 +1,56 @@
+{
+  "name": "Riccardo Apps",
+  "identifier": "io.github.riccardorizz.apps",
+  "sourceURL": "https://raw.githubusercontent.com/riccardorizz/YTMusicUltimate/main/source.json",
+  "iconURL": "https://raw.githubusercontent.com/riccardorizz/YTMusicUltimate/main/Resources/icon.png",
+  "apps": [
+    {
+      "name": "YTMusicUltimate",
+      "bundleIdentifier": "com.google.ios.youtubemusic",
+      "developerName": "riccardorizz",
+      "localizedDescription": "YouTube Music con YTMusicUltimate.",
+      "iconURL": "https://raw.githubusercontent.com/riccardorizz/YTMusicUltimate/main/Resources/icon.png",
+      "version": "9.47.2",
+      "versionDate": "2026-11-30",
+      "versionDescription": "9.47.2",
+      "downloadURL": "https://github.com/riccardorizz/YTMusicUltimate/releases/download/9.47.2/YTMusicUltimate.ipa",
+      "size": 110308958,
+      "versions": [
+        {
+          "version": "9.47.2",
+          "date": "2026-11-30",
+          "localizedDescription": "9.47.2",
+          "downloadURL": "https://github.com/riccardorizz/YTMusicUltimate/releases/download/9.47.2/YTMusicUltimate.ipa",
+          "size": 110308958,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "aps-environment",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.carplay-audio",
+          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
+          "com.apple.developer.mediasetup",
+          "com.apple.developer.networking.multicast",
+          "com.apple.developer.networking.wifi-info",
+          "com.apple.developer.siri",
+          "com.apple.security.application-groups",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "YouTube Music uses Bluetooth to locate and connect to Chromecast and other devices.",
+          "NSBluetoothPeripheralUsageDescription": "YouTube Music uses Bluetooth to locate and connect to Chromecast and other devices.",
+          "NSCameraUsageDescription": "To take a profile picture, allow YouTube Music to access your camera.",
+          "NSContactsUsageDescription": "This will allow you to invite your family into your membership plan.",
+          "NSLocalNetworkUsageDescription": "Access to your network allows YouTube Music to discover and connect to devices such as your TV.",
+          "NSMicrophoneUsageDescription": "This lets you include audio with your videos.",
+          "NSPhotoLibraryAddUsageDescription": "To save images, allow YouTube Music to access your photo library.",
+          "NSPhotoLibraryUsageDescription": "To choose a profile picture, allow YouTube Music to access your photos."
+        }
+      }
+    }
+  ],
+  "news": []
+}

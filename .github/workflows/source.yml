@@ -1,0 +1,26 @@
+name: Update AltStore source
+on:
+  release:
+    types: [published, released, edited]
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/source.py', '.github/workflows/source.yml']
+permissions:
+  contents: write
+concurrency: update-source
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - run: python3 .github/source.py
+      - run: |
+          git add source.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh AltStore source from latest stable IPA"
+          git push origin HEAD:main
