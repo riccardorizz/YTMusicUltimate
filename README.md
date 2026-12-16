@@ -1,4 +1,18 @@
 # YTMusicUltimate
+
+## Aggiungi Alt Source
+
+[![Apri Alt Source](https://img.shields.io/badge/Apri_Alt_Source-CC163A?style=for-the-badge)](https://raw.githubusercontent.com/riccardorizz/YTMusicUltimate/main/source.json)
+
+Copia il link qui sotto e incollalo in **Sources → +** su SideStore, AltStore Classic o in uno store compatibile con il formato AltStore.
+
+```text
+https://raw.githubusercontent.com/riccardorizz/YTMusicUltimate/main/source.json
+```
+
+Il link resta lo stesso a ogni nuova release stabile.
+
+
 <p align="center">
 <img src=https://user-images.githubusercontent.com/38832025/235781424-06d81647-b3db-4d9b-94dc-cd65cdf09145.png?raw=true) />
 </p>    
