@@ -49,6 +49,18 @@ app = dict(name="YTMusicUltimate", bundleIdentifier=info["CFBundleIdentifier"],
            downloadURL=url, size=len(data), versions=[v],
            appPermissions=dict(entitlements=sorted(permissions), privacy=privacy))
 feed = dict(name="Riccardo Apps", identifier="io.github.riccardorizz.apps",
-            sourceURL=raw+"source.json", iconURL=icon, apps=[app, json.loads(Path(".github/spotify.json").read_bytes())], news=[])
-Path("source.json").write_bytes((json.dumps(feed, indent=2, ensure_ascii=False)+"\n").encode())
+            sourceURL=raw+"source.json", iconURL=icon, apps=[app], news=[])
+
+def save(filename, source):
+    Path(filename).write_bytes((json.dumps(source, indent=2, ensure_ascii=False)+"\n").encode())
+
+# Keep the original subscription URL for existing Riccardo Apps users.
+with urlopen("https://raw.githubusercontent.com/riccardorizz/EeveeSpotify/main/source.json", timeout=30) as response:
+    spotify, = json.load(response)["apps"]
+if spotify["bundleIdentifier"] != "com.spotify.client" or not spotify["downloadURL"].startswith(
+        "https://github.com/riccardorizz/EeveeSpotify/releases/download/"):
+    raise ValueError("Unexpected Spotify source")
+save("youtube.json", dict(feed, name="YTMusicUltimate",
+     identifier="io.github.riccardorizz.ytmusicultimate", sourceURL=raw+"youtube.json"))
+save("source.json", dict(feed, apps=[app, spotify]))
 print(version, digest, len(permissions), len(privacy))

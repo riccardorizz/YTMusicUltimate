@@ -55,20 +55,20 @@
       "name": "EeveeSpotify",
       "developerName": "SideloadLabs",
       "bundleIdentifier": "com.spotify.client",
-      "iconURL": "https://raw.githubusercontent.com/riccardorizz/YTMusicUltimate/main/Resources/spotify-icon.png",
+      "iconURL": "https://raw.githubusercontent.com/riccardorizz/EeveeSpotify/main/icon.png",
       "localizedDescription": "EeveeSpotify 7.5.1 Unpatched per iPhone, senza componente Apple Watch. Installazione su dispositivo da verificare.",
       "version": "9.2.2",
       "versionDate": "2026-12-16",
       "versionDescription": "EeveeSpotify 7.5.1 Unpatched per iPhone, senza componente Apple Watch. Installazione su dispositivo da verificare.",
       "size": 166082321,
-      "downloadURL": "https://github.com/riccardorizz/YTMusicUltimate/releases/download/spotify-9.2.2-7.5.1-iphone/EeveeSpotify-iPhone.ipa",
+      "downloadURL": "https://github.com/riccardorizz/EeveeSpotify/releases/download/9.2.2-7.5.1-iphone/EeveeSpotify-iPhone.ipa",
       "versions": [
         {
           "version": "9.2.2",
           "date": "2026-12-16",
           "localizedDescription": "EeveeSpotify 7.5.1 Unpatched per iPhone, senza componente Apple Watch. Installazione su dispositivo da verificare.",
           "size": 166082321,
-          "downloadURL": "https://github.com/riccardorizz/YTMusicUltimate/releases/download/spotify-9.2.2-7.5.1-iphone/EeveeSpotify-iPhone.ipa",
+          "downloadURL": "https://github.com/riccardorizz/EeveeSpotify/releases/download/9.2.2-7.5.1-iphone/EeveeSpotify-iPhone.ipa",
           "minOSVersion": "15.0"
         }
       ],
