@@ -49,6 +49,6 @@ app = dict(name="YTMusicUltimate", bundleIdentifier=info["CFBundleIdentifier"],
            downloadURL=url, size=len(data), versions=[v],
            appPermissions=dict(entitlements=sorted(permissions), privacy=privacy))
 feed = dict(name="Riccardo Apps", identifier="io.github.riccardorizz.apps",
-            sourceURL=raw+"source.json", iconURL=icon, apps=[app], news=[])
+            sourceURL=raw+"source.json", iconURL=icon, apps=[app, json.loads(Path(".github/spotify.json").read_bytes())], news=[])
 Path("source.json").write_bytes((json.dumps(feed, indent=2, ensure_ascii=False)+"\n").encode())
 print(version, digest, len(permissions), len(privacy))

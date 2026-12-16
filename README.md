@@ -2,6 +2,8 @@
 
 ## Aggiungi Alt Source
 
+**Riccardo Apps** · YTMusicUltimate + [EeveeSpotify per iPhone](https://github.com/riccardorizz/YTMusicUltimate/releases/tag/spotify-9.2.2-7.5.1-iphone)
+
 [![Apri Alt Source](https://img.shields.io/badge/Apri_Alt_Source-CC163A?style=for-the-badge)](https://raw.githubusercontent.com/riccardorizz/YTMusicUltimate/main/source.json)
 
 Copia il link qui sotto e incollalo in **Sources → +** su SideStore, AltStore Classic o in uno store compatibile con il formato AltStore.
@@ -10,7 +12,7 @@ Copia il link qui sotto e incollalo in **Sources → +** su SideStore, AltStore 
 https://raw.githubusercontent.com/riccardorizz/YTMusicUltimate/main/source.json
 ```
 
-Il link resta lo stesso a ogni nuova release stabile.
+YouTube Music si aggiorna automaticamente a ogni release stabile. Spotify è fissato alla versione 9.2.2 con EeveeSpotify 7.5.1 senza Apple Watch.
 
 
 <p align="center">
